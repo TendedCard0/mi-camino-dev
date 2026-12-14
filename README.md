@@ -9,14 +9,14 @@ Dado un número guardado en una variable, muestra si es par o impar.
 - [x] Ejercicio 3: Tabla de multiplicar 
 Muestra la tabla de multiplicar de un número del 1 al 10, con el formato 7 x 3 = 21.
 
-----FALTAN----
-
-- [ ] Ejercicio 4: FizzBuzz (un clásico de entrevistas)
+- [x] Ejercicio 4: FizzBuzz (un clásico de entrevistas)
 Imprime los números del 1 al 30, pero:
 
 si el número es múltiplo de 3, imprime Fizz;
 si es múltiplo de 5, imprime Buzz;
 si es múltiplo de ambos, imprime FizzBuzz.
+
+----FALTAN----
 
 - [ ] Ejercicio 5: Función de promedio 
 Escribe una función que reciba un arreglo de calificaciones y devuelva el promedio. Pruébala con [8, 9, 7, 10, 6].
