@@ -6,10 +6,10 @@ Crea una variable con tu nombre y otra con tu edad. Muestra en consola algo como
 - [x] Ejercicio 2: Par o impar 
 Dado un número guardado en una variable, muestra si es par o impar.
 
-----FALTAN----
-
-- [ ] Ejercicio 3: Tabla de multiplicar 
+- [x] Ejercicio 3: Tabla de multiplicar 
 Muestra la tabla de multiplicar de un número del 1 al 10, con el formato 7 x 3 = 21.
+
+----FALTAN----
 
 - [ ] Ejercicio 4: FizzBuzz (un clásico de entrevistas)
 Imprime los números del 1 al 30, pero:
