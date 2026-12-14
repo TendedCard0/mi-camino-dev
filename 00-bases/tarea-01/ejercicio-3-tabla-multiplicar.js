@@ -1,8 +1,6 @@
 const valor = 5;
-let i = 0;
 
-do{ 
-    i = i + 1;
+for (let i = 1; i <= 10; i++) {
     const times = valor * i;
     console.log(`${valor} x ${i} = ${times}`);
-} while (i < 10);
+}
