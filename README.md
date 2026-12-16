@@ -1,4 +1,6 @@
-He terminado los siguientes ejercicios 
+# He terminado los siguientes ejercicios 
+
+## Tarea 1: logica de JavaScript
 
 - [x] Ejercicio 1: Saludo 
 Crea una variable con tu nombre y otra con tu edad. Muestra en consola algo como: Hola, soy Ana y tengo 21 años.
@@ -16,9 +18,9 @@ si el número es múltiplo de 3, imprime Fizz;
 si es múltiplo de 5, imprime Buzz;
 si es múltiplo de ambos, imprime FizzBuzz.
 
-----FALTAN----
-
-- [ ] Ejercicio 5: Función de promedio 
+- [x] Ejercicio 5: Función de promedio 
 Escribe una función que reciba un arreglo de calificaciones y devuelva el promedio. Pruébala con [8, 9, 7, 10, 6].
 
-- [ ] Reto extra : modifica el ejercicio 5 para que también diga si el alumno está "Aprobado" (promedio de 7 o más) o "Reprobado".  
+- [x] Reto extra : modifica el ejercicio 5 para que también diga si el alumno está "Aprobado" (promedio de 7 o más) o "Reprobado".
+
+# Tarea 2: ??? 
