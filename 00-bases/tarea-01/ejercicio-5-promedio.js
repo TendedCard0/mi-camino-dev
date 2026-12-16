@@ -1,20 +1,16 @@
-const calif = [8, 9, 7, 10, 6];
-let res = 0;
+const calificaciones = [8, 9, 7, 10, 6];
 
-for (let i = 1; i < calif.length; i++) {
-    function suma(n, i) {
-        if (n > 0) {
-            return n + calif[i];
-        } else {
-            return calif[0] + calif[i];
+function promedio(grades, length) {
+    if (length === 1) {
+        return grades[0];
+    } else { 
+        for (let i = 1; i < length; i++ ) {
+            suma = grades[0] + grades[1];
+            grades.splice(0,2);
+            grades.unshift(suma);
         }
-    }
-    if (res > 0) {
-        res = suma(res,i);
-    } else {
-        res = res + suma(res,i);
+        return grades[0]/length;
     }
 }
-const prom = res/calif.length;
-
-console.log(`Su promedio es de ${prom}`);
+const resultado = promedio(calificaciones, calificaciones.length);
+console.log(`Tu promedio es de ${resultado}`);
