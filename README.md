@@ -24,9 +24,9 @@
 - [x] Ejercicio 4: FizzBuzz (un clásico de entrevistas)
       Imprime los números del 1 al 30, pero:
 
-si el número es múltiplo de 3, imprime Fizz;
-si es múltiplo de 5, imprime Buzz;
-si es múltiplo de ambos, imprime FizzBuzz.
+      si el número es múltiplo de 3, imprime Fizz;
+      si es múltiplo de 5, imprime Buzz;
+      si es múltiplo de ambos, imprime FizzBuzz.
 
 - [x] Ejercicio 5: Función de promedio
       Escribe una función que reciba un arreglo de calificaciones y devuelva el promedio. Pruébala con [8, 9, 7, 10, 6].
@@ -38,9 +38,9 @@ si es múltiplo de ambos, imprime FizzBuzz.
 - [x] Ejercicio 1: Tu primer objeto
       Crea un objeto alumno con nombre, edad, carrera y calificaciones (un arreglo). Luego:
 
-imprime su nombre y su carrera usando las propiedades del objeto;
-agrégale una propiedad nueva, semestre, después de haberlo creado;
-cambia su edad.
+      imprime su nombre y su carrera usando las propiedades del objeto;
+      agrégale una propiedad nueva, semestre, después de haberlo creado;
+      cambia su edad.
 
 - [ ] Ejercicio 2: Reutiliza tu función
       Escribe una función resumen(alumno) que reciba el objeto y devuelva un texto como: Fernando (TIC's) - promedio: 8 - Aprobado. Usa tu función promedio del ejercicio 5. No la reescribas: cópiala y reutilízala.
@@ -50,17 +50,16 @@ cambia su edad.
 
 - [ ] Ejercicio 4: map
 
-A partir de tu arreglo de alumnos, obtén un arreglo solo con los nombres.
-Crea un arreglo de calificaciones con 1 punto extra cada una, sin pasar de 10, y sin modificar el original. Imprime ambos para comprobarlo.
+      A partir de tu arreglo de alumnos, obtén un arreglo solo con los nombres.
+      Crea un arreglo de calificaciones con 1 punto extra cada una, sin pasar de 10, y sin modificar el original. Imprime ambos para comprobarlo.
 
 - [ ] Ejercicio 5: filter y reduce
 
-Con filter, obtén solo los alumnos aprobados.
-Con reduce, reescribe tu función promedio. Es otra forma de hacer un acumulador; compárala con tu for.
+      Con filter, obtén solo los alumnos aprobados.
+      Con reduce, reescribe tu función promedio. Es otra forma de hacer un acumulador; compárala con tu for.
 
 - [ ] Reto extra: carrito de compras
       Crea un arreglo de productos (nombre, precio, cantidad) y calcula:
-
-el total a pagar;
-el producto más caro;
-la lista ordenada por precio con sort. ⚠️ Antes de usarlo, investiga si sort modifica el arreglo original. Ya sabes por qué importa.
+      el total a pagar;
+      el producto más caro;
+      la lista ordenada por precio con sort. ⚠️ Antes de usarlo, investiga si sort modifica el arreglo original. Ya sabes por qué importa.
