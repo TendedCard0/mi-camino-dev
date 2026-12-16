@@ -25,7 +25,7 @@ Escribe una función que reciba un arreglo de calificaciones y devuelva el prome
 
 ## Tarea 2: 
 
-- [ ] Ejercicio 1: Tu primer objeto
+- [x] Ejercicio 1: Tu primer objeto
 Crea un objeto alumno con nombre, edad, carrera y calificaciones (un arreglo). Luego:
 
 imprime su nombre y su carrera usando las propiedades del objeto;
