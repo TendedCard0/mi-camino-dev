@@ -23,4 +23,34 @@ Escribe una función que reciba un arreglo de calificaciones y devuelva el prome
 
 - [x] Reto extra : modifica el ejercicio 5 para que también diga si el alumno está "Aprobado" (promedio de 7 o más) o "Reprobado".
 
-# Tarea 2: ??? 
+## Tarea 2: 
+
+- [] Ejercicio 1: Tu primer objeto
+Crea un objeto alumno con nombre, edad, carrera y calificaciones (un arreglo). Luego:
+
+imprime su nombre y su carrera usando las propiedades del objeto;
+agrégale una propiedad nueva, semestre, después de haberlo creado;
+cambia su edad.
+
+- [] Ejercicio 2: Reutiliza tu función
+Escribe una función resumen(alumno) que reciba el objeto y devuelva un texto como: Fernando (TIC's) - promedio: 8 - Aprobado. Usa tu función promedio del ejercicio 5. No la reescribas: cópiala y reutilízala.
+
+- [] Ejercicio 3: Arreglo de objetos
+Crea un arreglo con al menos 4 alumnos (algunos aprobados y otros reprobados). Recórrelo con un ciclo for...of (investígalo, es nuevo) e imprime el resumen de cada uno.
+
+- [] Ejercicio 4: map
+
+A partir de tu arreglo de alumnos, obtén un arreglo solo con los nombres.
+Crea un arreglo de calificaciones con 1 punto extra cada una, sin pasar de 10, y sin modificar el original. Imprime ambos para comprobarlo.
+
+- [] Ejercicio 5: filter y reduce
+
+Con filter, obtén solo los alumnos aprobados.
+Con reduce, reescribe tu función promedio. Es otra forma de hacer un acumulador; compárala con tu for.
+
+- [] Reto extra: carrito de compras
+Crea un arreglo de productos (nombre, precio, cantidad) y calcula:
+
+el total a pagar;
+el producto más caro;
+la lista ordenada por precio con sort. ⚠️ Antes de usarlo, investiga si sort modifica el arreglo original. Ya sabes por qué importa.
