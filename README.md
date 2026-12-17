@@ -42,7 +42,7 @@ imprime su nombre y su carrera usando las propiedades del objeto;
 agrégale una propiedad nueva, semestre, después de haberlo creado;
 cambia su edad.
 
-- [ ] Ejercicio 2: Reutiliza tu función
+- [x] Ejercicio 2: Reutiliza tu función
       Escribe una función resumen(alumno) que reciba el objeto y devuelva un texto como: Fernando (TIC's) - promedio: 8 - Aprobado. Usa tu función promedio del ejercicio 5. No la reescribas: cópiala y reutilízala.
 
 - [ ] Ejercicio 3: Arreglo de objetos
