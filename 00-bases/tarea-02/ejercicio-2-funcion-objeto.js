@@ -2,7 +2,7 @@ const alumno = {
   nombre: "Fernando",
   carrera: "Tics",
   edad: 20,
-  calificaciones: [5, 6, 5],
+  calificaciones: [7, 7, 6.99],
 };
 
 function promedio(grades) {
@@ -22,8 +22,8 @@ function veredicto(resultado) {
 }
 
 function resumen(alumno) {
-  const prom = promedio(alumno.calificaciones).toFixed(2);
-  return `${alumno.nombre} (${alumno.carrera}) - promedio: ${prom} - ${veredicto(prom)}`;
+  const prom = promedio(alumno.calificaciones);
+  return `${alumno.nombre} (${alumno.carrera}) - promedio: ${prom.toFixed(2)} - ${veredicto(prom)}`;
 }
 
 const retorno = resumen(alumno);
