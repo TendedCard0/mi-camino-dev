@@ -2,7 +2,7 @@ const alumno = {
   nombre: "Fernando",
   carrera: "Tics",
   edad: 20,
-  calificaciones: [8, 9, 10, 7, 8, 7],
+  calificaciones: [5, 6, 5],
 };
 
 function promedio(grades) {
@@ -13,8 +13,7 @@ function promedio(grades) {
   return suma / grades.length;
 }
 
-function Schrödinger() {
-  const resultado = promedio(alumno.calificaciones);
+function veredicto(resultado) {
   if (resultado >= 7) {
     return "Aprobado";
   } else {
@@ -23,7 +22,8 @@ function Schrödinger() {
 }
 
 function resumen(alumno) {
-  return `${alumno.nombre} - promedio: ${promedio(alumno.calificaciones)} - ${Schrödinger()}`;
+  const prom = promedio(alumno.calificaciones).toFixed(2);
+  return `${alumno.nombre} (${alumno.carrera}) - promedio: ${prom} - ${veredicto(prom)}`;
 }
 
 const retorno = resumen(alumno);
